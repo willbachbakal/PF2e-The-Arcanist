@@ -1,6 +1,6 @@
 {
-  "id": "",
-  "title": "",
+  "id": "the-arcanist",
+  "title": "The Arcanist",
   "version": "#{VERSION}#",
   "library": "false",
   "compatibility": {
@@ -20,7 +20,7 @@
       }
     }
   },
-  "description": "",
+  "description": "A Wizard class archetype for Pathfinder Second Edition, offering flexible casting and feats that bend the rules of magic.",
   "authors": [
     {
       "name": "Teridax68",
@@ -29,9 +29,9 @@
   ],
   "packs": [
     {
-      "name": "",
-      "label": "",
-      "path": "packs/",
+      "name": "the-arcanist",
+      "label": "The Arcanist",
+      "path": "packs/the-arcanist",
       "type": "Item",
       "system": "pf2e",
       "flags": {}
@@ -44,5 +44,5 @@
   "manifest": "#{MANIFEST}#",
   "download": "#{DOWNLOAD}#",
   "license": "LICENSE",
-  "readme": ""
+  "readme": "https://homebrewery.naturalcrit.com/share/Kl91MO5q_ZMJ"
 }
